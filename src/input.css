@@ -4,11 +4,14 @@
 
 @layer base {
   :root {
-    --color-primary: 0deg 0% 14%;
-    --color-secondary: 0deg 0% 18%;
-    --color-accent: 3deg 74% 65%;
-    --color-text: 0deg 0% 100%;
-  }
+  --color-primary: 220 38% 7%;        
+  --color-secondary: 220 38% 14%;      
+  --color-accent: 0 84% 67%;           /* pink */
+  --color-text: 0 0% 96%;              /* white */
+
+  --color-aurora: 145 80% 55%;         /* bright aurora green */
+  --color-cosmos: 260 90% 75%;         /* cosmic lavender */
+}
 
   img {
     @apply rounded h-full object-cover;
